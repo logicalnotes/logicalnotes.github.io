@@ -1,6 +1,6 @@
 ---
 title: "What It Was Like Being a Soviet Spy in West Germany"
-date: 2026-12-03 23:00:00
+date: 2026-12-04 23:00:00
 categories: [Stories and History]
 tags: [cold war, kgb, sidewinder, spy story, west germany, missile theft, military history, espionage]
 ---
